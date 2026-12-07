@@ -16,4 +16,5 @@ urlpatterns = [
         views.PasswordChangeView.as_view(),
         name='password_change'
     ),
+    path('search/', views.search, name='search'),
 ]
